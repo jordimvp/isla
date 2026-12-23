@@ -25,6 +25,7 @@ Isla tiene una flecha en la barra de menús, arriba a la derecha. Con clic derec
 4. **Dock y ventanas:** en Ajustes de Isla → Dock, pulsa «Dar permiso» y activa Isla en la ventana que se abre. Después, sal de Isla y ábrela otra vez. El Dock parpadea un momento: es normal.
 5. **Touchpad:** desliza un dedo desde el borde: a la derecha, volumen; a la izquierda, brillo; abajo, adelantar o retroceder la canción. Volumen y brillo necesitan el permiso del punto anterior. Si no lo quieres, apágalo desde la flecha.
 6. **Volumen por app:** pulsa la flecha y, abajo del todo, salen las apps que están sonando (macOS 14.2 o posterior). Al bajar una, el Mac pedirá permiso para el audio del sistema.
+7. **La X roja:** al cerrar la última ventana de una app, la app se cierra del todo (si era la de música, se para). Necesita el permiso del punto 4. Si no lo quieres, apágalo desde la flecha.
 
 ## Actualizar
 
