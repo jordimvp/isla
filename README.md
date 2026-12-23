@@ -1,6 +1,6 @@
 # Isla
 
-App para Mac que convierte el notch en un panel: música, calendario, pomodoro, portapapeles, archivos y más. También añade al Dock la batería de los cascos y la próxima videollamada.
+App para Mac que convierte el notch en un panel: música, calendario, pomodoro, portapapeles, archivos y más. También añade al Dock la batería de los cascos y la próxima videollamada. Con gestos en los bordes del touchpad cambias el volumen, el brillo y la canción, y puedes ajustar el volumen de cada app por separado.
 
 ## Qué necesitas
 
@@ -23,6 +23,8 @@ Isla tiene una flecha en la barra de menús, arriba a la derecha. Con clic derec
 2. **Música:** pon una canción en Spotify o Música y acepta el permiso cuando lo pida.
 3. **Calendario:** pulsa la flecha y, en el calendario, «Dar permiso». Para ver el de Google, añade antes la cuenta en Ajustes del Sistema → Cuentas de Internet, con Calendarios activado.
 4. **Dock y ventanas:** en Ajustes de Isla → Dock, pulsa «Dar permiso» y activa Isla en la ventana que se abre. Después, sal de Isla y ábrela otra vez. El Dock parpadea un momento: es normal.
+5. **Touchpad:** desliza un dedo desde el borde: a la derecha, volumen; a la izquierda, brillo; abajo, adelantar o retroceder la canción. Volumen y brillo necesitan el permiso del punto anterior. Si no lo quieres, apágalo desde la flecha.
+6. **Volumen por app:** pulsa la flecha y, abajo del todo, salen las apps que están sonando (macOS 14.2 o posterior). Al bajar una, el Mac pedirá permiso para el audio del sistema.
 
 ## Actualizar
 
