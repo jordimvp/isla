@@ -1,6 +1,6 @@
 # Isla
 
-App para Mac que convierte el notch en un panel: música, calendario, pomodoro, portapapeles, archivos y más. También añade al Dock la batería de los cascos y la próxima videollamada. Con gestos en los bordes del touchpad cambias el volumen, el brillo y la canción, y puedes ajustar el volumen de cada app por separado.
+App para Mac que convierte el notch en un panel: música, calendario, tareas dictadas, pomodoro, portapapeles, archivos y más. También añade al Dock la batería de los cascos y la próxima videollamada. Con gestos en los bordes del touchpad cambias el volumen, el brillo y la canción, y puedes ajustar el volumen de cada app por separado.
 
 ## Qué necesitas
 
@@ -26,6 +26,8 @@ Isla tiene una flecha en la barra de menús, arriba a la derecha. Con clic derec
 5. **Touchpad:** desliza un dedo desde el borde: a la derecha, volumen; a la izquierda, brillo; abajo, adelantar o retroceder la canción. Volumen y brillo necesitan el permiso del punto anterior. Si no lo quieres, apágalo desde la flecha.
 6. **Volumen por app:** pulsa la flecha y, abajo del todo, salen las apps que están sonando (macOS 14.2 o posterior). Al bajar una, el Mac pedirá permiso para el audio del sistema.
 7. **La X roja:** al cerrar la última ventana de una app, la app se cierra del todo (si era la de música, se para). Necesita el permiso del punto 4. Si no lo quieres, apágalo desde la flecha.
+8. **Tareas:** en el panel, pulsa el micrófono y di algo como «llamar a Marta mañana a las diez». Acepta los permisos de micrófono, voz y Recordatorios. Se guardan en la lista Isla de la app Recordatorios.
+9. **Claude Code, si lo usas:** viene apagado. En Ajustes → Claude lo enciendes para ver en qué trabaja y aprobar o rechazar sus permisos desde el notch; para eso, Isla añade unas líneas a su configuración y las quita al apagarlo. Aparte tienes «Chivato de llamadas», que antes de cada videollamada busca en Fathom en qué quedasteis, y «Seguir con la tapa cerrada», todavía en pruebas: úsalo en una mesa, nunca en la mochila.
 
 ## Actualizar
 
@@ -34,5 +36,6 @@ Se actualiza sola: baja la versión nueva y la pone la próxima vez que se abre.
 ## Quitar
 
 1. En Ajustes de Isla → Dock, desactívalo, para que no quede un hueco vacío.
-2. Sal de Isla.
-3. Arrastra Isla desde Aplicaciones a la papelera.
+2. Si encendiste Claude, apágalo ahí también, para que quite lo que añadió.
+3. Sal de Isla.
+4. Arrastra Isla desde Aplicaciones a la papelera.
